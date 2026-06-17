@@ -37,7 +37,6 @@ export default function Home() {
   const [displayNameInput, setDisplayNameInput] = useState<string>('');
   const [isEditingName, setIsEditingName] = useState<boolean>(false);
   
-  // Modals visibility
   const [showMapModal, setShowMapModal] = useState<boolean>(false);
   const [showMobileSync, setShowMobileSync] = useState<boolean>(false);
 
